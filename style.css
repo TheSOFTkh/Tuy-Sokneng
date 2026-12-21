@@ -56,7 +56,7 @@ h1{font-size:clamp(4.5rem,7.5vw,7.1rem);letter-spacing:-.044em;word-spacing:.05e
 .intro{margin:20px 0 32px}
 .buttons{gap:14px;flex-wrap:wrap}
 .portrait{position:absolute;bottom:0;right:-.6%;width:52.3%;aspect-ratio:700/565;isolation:isolate}
-.photo{display:block;position:absolute;inset:0;width:100%;height:100%;stroke:none;fill:#000}
+.photo{display:block;position:absolute;bottom:0;left:11%;width:78%;height:auto}
 .halo,.disc{position:absolute;left:50%;top:17%;transform:translateX(-50%);width:77%;aspect-ratio:1;border-radius:50%;z-index:-1}
 .disc{overflow:hidden;background:linear-gradient(142deg,#299671 0%,#00795c 45%,#005443 88%)}
 .disc:before,.disc:after{content:"";position:absolute;width:98%;height:70%;background:url("assets/kbach.png") top left/contain no-repeat;mix-blend-mode:luminosity;opacity:.095;transform:rotate(8deg);left:-1%;top:4%}
